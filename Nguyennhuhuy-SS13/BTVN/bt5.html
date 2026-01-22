@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Header & Banner Responsive</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f5f6fa;
+        }
+        header {
+            background: #fff;
+            border-bottom: 1px solid #eee;
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: auto;
+            padding: 12px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #e53935;
+        }
+
+        .logo span {
+            color: #3f51b5;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 25px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-size: 15px;
+        }
+
+        nav a.active {
+            color: #3f51b5;
+            font-weight: 600;
+        }
+
+        .user {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 14px;
+        }
+
+        .user img {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+        }
+        .banner {
+            background: linear-gradient(135deg, #5f6df5, #6c63ff);
+            color: #fff;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .banner h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .banner p {
+            font-size: 15px;
+            opacity: 0.9;
+        }
+        @media (max-width: 768px) {
+
+            .header-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+                gap: 12px;
+            }
+
+            nav a {
+                font-size: 16px;
+            }
+
+            .user {
+                flex-direction: column;
+                gap: 6px;
+            }
+
+            .banner {
+                padding: 50px 20px;
+            }
+
+            .banner h1 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="header-container">
+        <div class="logo">RK<span>Edu</span></div>
+
+        <nav>
+            <ul>
+                <li><a href="#">Trang chủ</a></li>
+                <li><a href="#">Khóa học</a></li>
+                <li><a href="#" class="active">Khóa học của tôi</a></li>
+                <li><a href="#">Liên hệ</a></li>
+            </ul>
+        </nav>
+
+        <div class="user">
+            <img src="https://i.pravatar.cc/40" alt="">
+            <span>Nguyễn Văn A</span>
+        </div>
+    </div>
+</header>
+
+<!-- BANNER -->
+<section class="banner">
+    <h1>Khóa Học Của Tôi</h1>
+    <p>Tiếp tục hành trình học tập và phát triển kỹ năng của bạn</p>
+</section>
+
+</body>
+</html>

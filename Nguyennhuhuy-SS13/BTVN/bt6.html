@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Khóa học của tôi</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f5f6fa;
+        }
+
+        .banner {
+            background: linear-gradient(135deg, #5f6df5, #6c63ff);
+            color: #fff;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .banner h1 {
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        .banner p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .tab-container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 12px;
+        }
+
+        .tab {
+            padding: 10px 18px;
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+            background: #fff;
+            font-size: 14px;
+            cursor: pointer;
+            color: #333;
+        }
+
+        .tab.active {
+            background: #5f6df5;
+            color: #fff;
+            border-color: #5f6df5;
+        }
+
+        @media (max-width: 768px) {
+            .banner {
+                padding: 45px 20px;
+            }
+
+            .banner h1 {
+                font-size: 24px;
+            }
+
+            .tabs {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .tab {
+                width: 100%;
+                text-align: center;
+                padding: 12px;
+                font-size: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<section class="banner">
+    <h1>Khóa Học Của Tôi</h1>
+    <p>Tiếp tục hành trình học tập và phát triển kỹ năng của bạn</p>
+</section>
+
+<div class="tab-container">
+    <div class="tabs">
+        <div class="tab active">Tất cả khóa học (4)</div>
+        <div class="tab">Đang học (2)</div>
+        <div class="tab">Hoàn thành (1)</div>
+        <div class="tab">Đã lưu (1)</div>
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Thống kê học tập</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #f5f6fa;
+        }
+
+        .stats-container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .stats-title {
+            text-align: center;
+            font-size: 24px;
+            margin-bottom: 30px;
+            font-weight: 600;
+        }
+
+        .stats {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .stat-item {
+            background: #fff;
+            width: 200px;
+            padding: 30px 20px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 16px rgba(0,0,0,0.06);
+        }
+
+        .stat-item img {
+            width: 40px;
+            margin-bottom: 12px;
+        }
+
+        .stat-number {
+            font-size: 28px;
+            font-weight: 700;
+            color: #5f6df5;
+            margin-bottom: 6px;
+        }
+
+        .stat-text {
+            font-size: 14px;
+            color: #666;
+        }
+
+        @media (max-width: 768px) {
+            .stats {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .stat-item {
+                width: 100%;
+                max-width: 320px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="stats-container">
+    <div class="stats-title">Thống Kê Học Tập</div>
+
+    <div class="stats">
+        <div class="stat-item">
+            <img src="https://cdn-icons-png.flaticon.com/512/2991/2991148.png">
+            <div class="stat-number">4</div>
+            <div class="stat-text">Tổng khóa học</div>
+        </div>
+
+        <div class="stat-item">
+            <img src="https://cdn-icons-png.flaticon.com/512/1828/1828640.png">
+            <div class="stat-number">2</div>
+            <div class="stat-text">Đang học</div>
+        </div>
+
+        <div class="stat-item">
+            <img src="https://cdn-icons-png.flaticon.com/512/845/845646.png">
+            <div class="stat-number">1</div>
+            <div class="stat-text">Hoàn thành</div>
+        </div>
+
+        <div class="stat-item">
+            <img src="https://cdn-icons-png.flaticon.com/512/992/992700.png">
+            <div class="stat-number">43</div>
+            <div class="stat-text">Giờ học</div>
+        </div>
+
+        <div class="stat-item">
+            <img src="https://cdn-icons-png.flaticon.com/512/3135/3135800.png">
+            <div class="stat-number">1</div>
+            <div class="stat-text">Chứng chỉ</div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

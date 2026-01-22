@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        body{
+          padding:20px;
+          width:520px;      
+          display:flex;
+
+
+        }
+        .register-head{
+            text-align: left;
+            line-height: 1.5;
+            padding:20px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+        }
+
+
+        .row{
+            display:flex;
+        }
+        .row .form-group{
+            gap:10px;
+            flex:1;
+            
+        }
+        .form-group{
+             margin-top:20px;
+             margin-right: 10px;
+        }
+        .form-group input{
+            width:100%;
+            padding: 10px 12px;
+            border-radius: 10px;
+            outline:none;
+            border:1px solid #ddd;
+            
+        }
+        button {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            background: #1e6cff;
+            color: #fff;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        .login-text{
+            text-align: center;
+            margin-top:15px;
+        }
+        .login-text a{
+            text-decoration: none;
+        }
+        @media (max-width:768px){
+            body{
+                width:100%;
+                height:auto;
+
+            }
+            .row{
+                flex-direction: column;
+                gap:0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="register-head">
+
+    <h2 align="center">Đăng ký</h2>
+    <p align="center">Tạo tài khoản để bắt đầu học tập trên hệ thống</p>
+    
+    <div>
+        <form>
+            <div class="row">
+            <div class="form-group">
+                <lable>Họ và tên đệm</lable>
+                <input type="text" placeholder="Nguyen Van a">
+            </div>
+            <div class="form-group">
+                <lable>Tên đầy đủ</lable>
+                <input type="text" placeholder="An">
+            </div>
+            </div>
+            <div class="form-group">
+                <label>So dien thoai</label><br>
+                <input type="text" placeholder="0378887863">
+
+            </div>
+            <div class="form-group">
+                <lable>email</lable><br>
+                <input type="email" placeholder="Nhap dia chi email">
+            </div>
+            <div class="form-group">
+                <lable>Mat khau</lable><br>
+                <input type="password" placeholder="Nhap mat khau">
+            </div>
+            <div class="form-group">
+                <lable>Nhap lai mat khau</lable><br>
+                <input type="password" placeholder="Nhap lai mat khau">
+            </div>
+                
+            <button type="submit">Dang ky</button>
+
+        </form>
+            <p class="login-text">
+                Da co tai khoan? <a href="#">Dang nhap</a>
+            </p>
+    </div></div>
+    
+</body>
+</html>

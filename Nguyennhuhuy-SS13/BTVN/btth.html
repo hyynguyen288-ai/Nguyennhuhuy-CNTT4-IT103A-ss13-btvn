@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>IT Course</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background: #fff;
+            color: #222;
+        }
+
+        header {
+            background: #222;
+            color: #fff;
+        }
+
+        .header-inner {
+            max-width: 1200px;
+            margin: auto;
+            padding: 12px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-weight: bold;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+            font-size: 14px;
+        }
+
+        .menu-btn {
+            display: none;
+            font-size: 22px;
+        }
+
+        .banner {
+            background: #1673ff;
+            color: #fff;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .banner h1 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        .banner p {
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+        .banner button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 6px;
+            background: #fff;
+            color: #1673ff;
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .features {
+            max-width: 1200px;
+            margin: 50px auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            gap: 30px;
+            text-align: center;
+        }
+
+        .feature {
+            flex: 1;
+        }
+
+        .feature img {
+            width: 32px;
+            margin-bottom: 10px;
+        }
+
+        .feature h3 {
+            font-size: 16px;
+            margin-bottom: 6px;
+        }
+
+        .feature p {
+            font-size: 13px;
+            color: #666;
+        }
+
+        .consult {
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 0 20px;
+            text-align: center;
+        }
+
+        .consult h2 {
+            margin-bottom: 20px;
+        }
+
+        .consult input {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 12px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+
+        .consult button {
+            width: 100%;
+            padding: 10px;
+            background: #1a7f37;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #222;
+            color: #aaa;
+            text-align: center;
+            padding: 15px;
+            font-size: 13px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                display: none;
+            }
+
+            .menu-btn {
+                display: block;
+            }
+
+            .banner h1 {
+                font-size: 24px;
+            }
+
+            .features {
+                flex-direction: column;
+                gap: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="header-inner">
+        <div class="logo">IT Course</div>
+        <nav>
+            <span>Trang chủ</span>
+            <span>Khóa học</span>
+            <span>Liên hệ</span>
+        </nav>
+        <div class="menu-btn">☰</div>
+    </div>
+</header>
+
+<section class="banner">
+    <h1>Trở thành lập trình viên chuyên nghiệp</h1>
+    <p>Học ngay hôm nay để đón đầu xu hướng công nghệ</p>
+    <button>Đăng ký ngay</button>
+</section>
+
+<section class="features">
+    <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/1828/1828640.png">
+        <h3>Công nghệ hiện đại</h3>
+        <p>Cập nhật liên tục theo xu hướng mới nhất</p>
+    </div>
+
+    <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/1077/1077114.png">
+        <h3>Học cùng chuyên gia</h3>
+        <p>Giảng viên là các lập trình viên có kinh nghiệm</p>
+    </div>
+
+    <div class="feature">
+        <img src="https://cdn-icons-png.flaticon.com/512/3135/3135800.png">
+        <h3>Cơ hội việc làm</h3>
+        <p>Kết nối doanh nghiệp, đảm bảo thực tập & việc làm</p>
+    </div>
+</section>
+
+<section class="consult">
+    <h2>Đăng ký nhận tư vấn</h2>
+    <input type="text" placeholder="Họ và tên">
+    <input type="email" placeholder="Email">
+    <button>Gửi đăng ký</button>
+</section>
+
+<footer>
+    © 2025 IT Course. All rights reserved.
+</footer>
+
+</body>
+</html>
